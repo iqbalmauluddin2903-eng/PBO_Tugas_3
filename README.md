@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E65100,100:FF9800&height=210&section=header&text=GOGO%20Family&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=POS%20Kasir%20%26%20Dapur%20Paralel%20%7C%20Java%20Swing%20%2B%20Multithreading%20%2B%20MySQL&descAlignY=62&descSize=17" alt="GOGO Family Header"/>
+<img src="assets/header.svg" alt="GOGO Family Header" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=E65100&center=true&vCenter=true&width=680&lines=Aplikasi+Kasir+%26+Dapur+berbasis+Java+Swing;2+Koki+Paralel+dengan+ExecutorService+%F0%9F%94%A5;Jam+Real-Time%2C+Sync+Omzet+%26+Koneksi+MySQL+%2B+Mode+Offline+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG"/>
 
@@ -244,6 +245,9 @@ java -cp "bin;lib/mysql-connector-j-26.10.0.jar" GogoFamily
 📦 Testing_thread
  ┣ 📂 .vscode
  ┃ ┗ ⚙️ settings.json
+ ┣ 📂 assets
+ ┃ ┣ 🖼️ header.svg
+ ┃ ┗ 🖼️ footer.svg
  ┣ 📂 bin
  ┃ ┗ ☕ *.class
  ┣ 📂 lib
@@ -263,5 +267,6 @@ java -cp "bin;lib/mysql-connector-j-26.10.0.jar" GogoFamily
 *Dibuat dengan ☕, Java Swing, dan Multithreading oleh* **Iqbal Mauluddin**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9800,100:E65100&height=120&section=footer" alt="footer"/>
+<img src="assets/footer.svg" alt="GOGO Family Footer" width="100%"/>
 
 </div>
