@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="gogoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E65100"/>
+      <stop offset="100%" stop-color="#FF9800"/>
+    </linearGradient>
+    <style>
+      .title {
+        animation: fadeSlide 1s ease-out forwards;
+      }
+      .subtitle {
+        opacity: 0;
+        animation: fadeSlideSub 1s ease-out 0.25s forwards;
+      }
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(-8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeSlideSub {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <path fill="url(#gogoGrad)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="
+        M0,0 L1200,0 L1200,155 Q900,220 600,165 Q300,110 0,175 Z;
+        M0,0 L1200,0 L1200,175 Q900,120 600,175 Q300,215 0,150 Z;
+        M0,0 L1200,0 L1200,155 Q900,220 600,165 Q300,110 0,175 Z
+      "/>
+  </path>
+
+  <text x="600" y="90" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="1" class="title">
+    GOGO Family
+  </text>
+  <text x="600" y="132" text-anchor="middle" fill="#FFF3E0" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="18" font-weight="500" class="subtitle">
+    POS Kasir &amp; Dapur Paralel | Java Swing + Multithreading + MySQL
+  </text>
+</svg>
